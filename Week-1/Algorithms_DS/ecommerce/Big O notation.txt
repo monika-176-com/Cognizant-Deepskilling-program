@@ -1,0 +1,16 @@
+Big O notation is used to describe the efficiency of an algorithm by measuring how its execution time or memory usage grows as the input size increases. It helps compare different algorithms and choose the most efficient one.
+
+Search Operation Cases
+Best Case: The element is found immediately.
+Average Case: The element is found after checking some of the elements.
+Worst Case: The element is found at the last position or is not present.
+
+Analysis
+| Algorithm     | Best Case | Average Case | Worst Case |
+| ------------- | --------- | ------------ | ---------- |
+| Linear Search | O(1)      | O(n)         | O(n)       |
+| Binary Search | O(1)      | O(log n)     | O(log n)   |
+
+Conclusion
+
+Binary Search is more suitable for an e-commerce platform because it searches much faster than Linear Search when the product list is sorted. It reduces the search time significantly for large datasets.

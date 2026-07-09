@@ -1,0 +1,16 @@
+Recursion is a programming technique in which a method calls itself repeatedly until a base condition is reached. It simplifies problems that can be divided into smaller similar subproblems.
+
+Analysis
+Time Complexity
+Recursive Algorithm: O(n), where n is the number of years.
+Each recursive call performs one multiplication.
+Optimization
+
+The recursive solution can be optimized by:
+
+Using an iterative approach, which avoids recursive function call overhead.
+Using the mathematical formula:
+Future Value=Current Value×(1+Growth Rate)
+Years
+
+This computes the result directly and is more efficient for large values of n.
