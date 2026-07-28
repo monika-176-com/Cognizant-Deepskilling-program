@@ -103,6 +103,30 @@ Implemented:
 - `assertNotNull()`
 
 ---
+# 5. Logging Error Messages and Warning Levels using SLF4J
+This project demonstrates how to use **SLF4J (Simple Logging Facade for Java)** with **Logback** to log messages at different logging levels in a Java application.
+## Project Structure
+
+```
+demo
+│── pom.xml
+└── src
+    ├── main
+    │   └── java
+    │       └── com
+    │           └── example
+    │               └── LoggingExample.java
+    └── test
+```
+
+## Explanation
+
+- **SLF4J** provides a common logging API.
+- **Logback** is the logging implementation used by SLF4J.
+- The application creates a logger using `LoggerFactory`.
+- Different log levels (`ERROR`, `WARN`, `INFO`, and `DEBUG`) are used to record application events.
+
+This project demonstrates how to integrate SLF4J with Logback in a Maven-based Java application and generate log messages at different logging levels. Logging helps developers debug, monitor, and maintain applications effectively.
 
 ## 🛠️ Technologies Used
 
